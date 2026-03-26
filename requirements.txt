@@ -1,0 +1,9 @@
+streamlit>=1.30
+pandas
+numpy
+plotly
+nltk
+vaderSentiment
+textblob
+wordcloud
+matplotlib
